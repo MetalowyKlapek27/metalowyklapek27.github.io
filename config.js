@@ -9,7 +9,7 @@ window.PROFILE_CONFIG = {
     sparkles: false
   },
   banner: {
-    image: "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2F6Z284Y3J5ZmpxN2I3N3phZ2Jpc3loMWZnZHV5bWl4NGFiZzMycyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RyrAgBKLtNdGU/giphy.gif",
+    image: "https://cdnb.artstation.com/p/assets/images/images/077/404/713/original/ivan-boyko-ornaments4-2.gif?1719369890",
     alt: "Profile banner"
   },
   github: {
