@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+start-local.ps1
+message*.txt
+linki.txt
+import_piosenki.py
+*.tmp.html
+*-test.png
