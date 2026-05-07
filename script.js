@@ -584,10 +584,37 @@ function setupCardTilt() {
 
 function setupEffects() {
   $("#noiseLayer").style.display = config.effects?.noise === false ? "none" : "block";
-  setupShaderBackground();
+  setupBackgroundVideo();
   setupCursor();
   setupCardTilt();
   setupRays();
+}
+
+function setupBackgroundVideo() {
+  const video = $("#backgroundVideo");
+  if (!video) return;
+
+  video.src = config.effects?.backgroundVideo || "tlo/background.mp4";
+
+  let targetX = 0;
+  let targetY = 0;
+  let currentX = 0;
+  let currentY = 0;
+
+  window.addEventListener("pointermove", (event) => {
+    targetX = ((event.clientX / Math.max(window.innerWidth, 1)) - 0.5) * window.innerWidth * -0.18;
+    targetY = ((event.clientY / Math.max(window.innerHeight, 1)) - 0.5) * window.innerHeight * -0.12;
+  }, { passive: true });
+
+  function animate() {
+    currentX += (targetX - currentX) * 0.18;
+    currentY += (targetY - currentY) * 0.18;
+    video.style.transform = `translate3d(${currentX}px, ${currentY}px, 0) scale(1.18)`;
+    requestAnimationFrame(animate);
+  }
+
+  video.play().catch(() => {});
+  requestAnimationFrame(animate);
 }
 
 async function setupShaderBackground() {

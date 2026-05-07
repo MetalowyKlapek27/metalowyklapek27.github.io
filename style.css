@@ -110,15 +110,16 @@ body.intro-active .app {
   z-index: 3;
 }
 
-.shader-background {
+.background-video {
   background: #000;
   filter: brightness(0.62);
   height: 100vh;
   inset: 0;
+  object-fit: cover;
   opacity: 1;
   pointer-events: none;
   position: fixed;
-  transform: scale(1.01);
+  transform: scale(1.18);
   transform-origin: center;
   width: 100vw;
   z-index: 0;

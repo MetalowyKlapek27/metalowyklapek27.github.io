@@ -1,5 +1,15 @@
 __pycache__/
 *.pyc
+
+# Lokalny generator tla MP4 - strona go nie potrzebuje na GitHubie.
+render_background_mp4.py
+
+# Zrodlowe shadery do generatora. Strona uzywa juz tylko tlo/background.mp4.
+tlo/*.frag
+
+# Tymczasowe pliki z renderowania/testow.
+rendered-background-frames/
+tlo/test-background.mp4
 start-local.ps1
 message*.txt
 linki.txt

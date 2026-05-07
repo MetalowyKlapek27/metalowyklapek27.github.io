@@ -186,6 +186,7 @@ window.PROFILE_CONFIG = {
   effects: {
     customCursor: true,
     noise: true,
+    backgroundVideo: "tlo/background.mp4",
     rays: {
       enabled: false,
       origin: "right",
